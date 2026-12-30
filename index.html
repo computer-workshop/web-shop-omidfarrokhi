@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Discover coffee blends and brewing essentials at Kaafi, a coffee shop inspired by Middle Eastern coffeehouse traditions.">
+    <title>Kaafi | Coffee Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Unbounded:wght@500;600;700;800&display=swap"
+      rel="stylesheet">
+    <link rel="icon" href="images/kaafi-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="index.html" aria-label="Kaafi home">
+        <img src="images/kaafi-logo.svg" alt="Kaafi coffee shop logo">
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart <span id="cart-count">0</span></a>
+        <a href="orders.html">My Orders</a>
+      </nav>
+
+      <a class="button button--primary" href="products.html">Order coffee</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero__image" src="images/kaafi-hero-coffee-grain.png"
+          alt="A glass of iced coffee beside a moka pot on a dark geometric patterned surface">
+        <div class="hero__content">
+          <p class="eyebrow">A heritage coffeehouse</p>
+          <h1 id="hero-title">Coffee, steeped <br>in heritage</h1>
+          <p>Discover comforting blends and rich coffee rituals,<br>crafted to suit every taste.</p>
+          <a class="button button--primary" href="products.html">Explore our coffee</a>
+        </div>
+      </section>
+
+      <section class="categories" aria-labelledby="categories-title">
+        <p class="eyebrow">Find your cup</p>
+        <h2 id="categories-title">Shop by category</h2>
+        <div class="category-grid">
+          <a class="category-card" href="products.html" data-category="coffee-beans">
+            <h3>Whole Beans</h3>
+            <p>Fresh beans for your own perfect brew.</p>
+            <span>Explore beans</span>
+          </a>
+          <a class="category-card" href="products.html" data-category="ground-coffee">
+            <h3>Ground Coffee</h3>
+            <p>Rich, aromatic coffee ready to brew.</p>
+            <span>Explore ground coffee</span>
+          </a>
+          <a class="category-card" href="products.html" data-category="brewing-tools">
+            <h3>Brewing Tools</h3>
+            <p>Thoughtful essentials for your coffee ritual.</p>
+            <span>Explore tools</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="offers" aria-labelledby="offers-title">
+        <p class="eyebrow">A little something special</p>
+        <h2 id="offers-title">Current offers</h2>
+        <div class="product-grid">
+          <article class="product-card" data-id="offer-1" data-category="coffee-beans">
+            <a class="product-card__details" href="product.html">
+              <img src="images/houseBlend.jpg" alt="Kaafi house blend coffee">
+              <h3>House Blend Beans</h3>
+            </a>
+            <p>Balanced notes of cocoa and toasted nuts.</p>
+            <p class="product-card__price"><del>$32.00</del> <strong>$28.00</strong></p>
+            <span class="product-card__badge">Special offer</span>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-id="offer-2" data-category="ground-coffee">
+            <a class="product-card__details" href="product.html">
+              <img src="images/cardamom.jpg" alt="Kaafi cardamom coffee">
+              <h3>Cardamom Coffee</h3>
+            </a>
+            <p>Warm spice meets a deep, smooth roast.</p>
+            <p class="product-card__price"><del>$30.00</del> <strong>$25.50</strong></p>
+            <span class="product-card__badge">Special offer</span>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-id="offer-3" data-category="ground-coffee">
+            <a class="product-card__details" href="product.html">
+              <img src="images/arabic.jpg" alt="Kaafi Arabic coffee blend">
+              <h3>Arabic Coffee Blend</h3>
+            </a>
+            <p>A fragrant blend for slow, shared moments.</p>
+            <p class="product-card__price"><del>$39.00</del> <strong>$33.50</strong></p>
+            <span class="product-card__badge">Special offer</span>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-id="offer-4" data-category="brewing-tools">
+            <a class="product-card__details" href="product.html">
+              <img src="images/mokaPot.jpg" alt="Classic moka pot for stovetop coffee brewing">
+              <h3>Classic Moka Pot</h3>
+            </a>
+            <p>A stovetop favorite for rich coffee at home.</p>
+            <p class="product-card__price"><del>$125.00</del> <strong>$109.00</strong></p>
+            <span class="product-card__badge">Special offer</span>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-title">
+        <p class="eyebrow">Chosen by Kaafi</p>
+        <h2 id="featured-title">Featured favorites</h2>
+        <div class="product-grid">
+          <article class="product-card" data-id="featured-1" data-category="coffee-beans">
+            <a class="product-card__details" href="product.html">
+              <img src="images/darkRoast.jpg" alt="Kaafi dark roast coffee beans">
+              <h3>Dark Roast Beans</h3>
+            </a>
+            <p>Bold, full-bodied, and made for espresso.</p>
+            <p class="product-card__price"><strong>$34.00</strong></p>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-id="featured-2" data-category="ground-coffee">
+            <a class="product-card__details" href="product.html">
+              <img src="images/findGround.jpg" alt="Kaafi finely ground coffee">
+              <h3>Fine Ground Coffee</h3>
+            </a>
+            <p>Finely milled for a rich traditional cup.</p>
+            <p class="product-card__price"><strong>$27.50</strong></p>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-id="featured-3" data-category="coffee-beans">
+            <a class="product-card__details" href="product.html">
+              <img src="images/singleOrigin.jpg" alt="Kaafi single-origin coffee beans">
+              <h3>Single-Origin Beans</h3>
+            </a>
+            <p>A bright, fragrant cup with a gentle finish.</p>
+            <p class="product-card__price"><strong>$42.00</strong></p>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-id="featured-4" data-category="brewing-tools">
+            <a class="product-card__details" href="product.html">
+              <img src="images/homeBrewingSet.jpg" alt="Kaafi home coffee brewing set">
+              <h3>Home Brewing Set</h3>
+            </a>
+            <p>Simple essentials for a slower coffee ritual.</p>
+            <p class="product-card__price"><strong>$98.00</strong></p>
+            <button class="button" type="button">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="wordmark-strip" aria-label="Coffee and pastry favorites">
+        <div class="wordmark-strip__track">
+          <span lang="ar" dir="rtl">قهوة عربية</span><span aria-hidden="true">•</span>
+          <span lang="ar" dir="rtl">كرواسون</span><span aria-hidden="true">•</span>
+          <span lang="ar" dir="rtl">قهوة بالهيل</span><span aria-hidden="true">•</span>
+          <span lang="ar" dir="rtl">معجنات</span><span aria-hidden="true">•</span>
+          <span lang="ar" dir="rtl">قهوة باردة</span><span aria-hidden="true">•</span>
+          <span lang="ar" dir="rtl">اسپرسو</span>
+        </div>
+      </section>
+
+      <section class="benefits" aria-labelledby="benefits-title">
+        <p class="eyebrow">The Kaafi promise</p>
+        <h2 id="benefits-title">Good coffee, thoughtfully made</h2>
+        <ul class="benefit-list">
+          <li>
+            <h3>Carefully chosen beans</h3>
+            <p>Every blend is selected for a comforting, balanced cup.</p>
+          </li>
+          <li>
+            <h3>Freshness in every order</h3>
+            <p>We pack each order with care so the aroma arrives with it.</p>
+          </li>
+          <li>
+            <h3>Made for sharing</h3>
+            <p>Our coffee brings a little warmth to everyday gatherings.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a href="index.html">Kaafi</a>
+        <p>A coffeehouse built on top of heritage.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="orders.html">Orders</a>
+      </nav>
+      <small>© 2026 Kaafi Coffee Store. All rights reserved.</small>
+    </footer>
+  </body>
+
+</html>

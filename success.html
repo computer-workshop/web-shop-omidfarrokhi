@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Kaafi order has been placed successfully.">
+    <title>Order Confirmed | Kaafi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/kaafi-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="index.html" aria-label="Kaafi home"><img src="images/kaafi-logo.svg" alt="Kaafi coffee shop logo"></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="products.html">Products</a>
+        <a href="cart.html">Cart <span id="cart-count">0</span></a><a href="orders.html">My Orders</a>
+      </nav>
+      <a class="button button--primary" href="products.html">Order coffee</a>
+    </header>
+    <main>
+      <section class="order-confirmation" aria-labelledby="confirmation-title">
+        <span class="order-confirmation__mark" aria-hidden="true">✓</span>
+        <p class="eyebrow">Thank you for choosing Kaafi</p>
+        <h1 id="confirmation-title">Your order is confirmed</h1>
+        <p>We’re preparing your coffee with care. A confirmation has been sent to your email.</p>
+        <p class="order-confirmation__number">Order reference <strong>#KAFI-2048</strong></p>
+        <a class="button button--primary" href="products.html">Continue shopping</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><a href="index.html">Kaafi</a><p>A coffeehouse inspired by heritage, craft, and good company.</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="cart.html">Cart</a><a href="orders.html">My Orders</a></nav>
+      <small>© 2026 Kaafi Coffee Store. All rights reserved.</small>
+    </footer>
+  </body>
+</html>

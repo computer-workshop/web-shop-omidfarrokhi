@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your Kaafi coffee order before checkout.">
+    <title>Your Cart | Kaafi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/kaafi-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="index.html" aria-label="Kaafi home"><img src="images/kaafi-logo.svg" alt="Kaafi coffee shop logo"></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="products.html">Products</a>
+        <a href="cart.html" aria-current="page">Cart <span id="cart-count">2</span></a>
+        <a href="orders.html">My Orders</a>
+      </nav>
+      <a class="button button--primary" href="products.html">Order coffee</a>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Cart</li></ol></nav>
+      <section class="cart-page" aria-labelledby="cart-title">
+        <p class="eyebrow">Your selection</p>
+        <h1 id="cart-title">Shopping cart</h1>
+        <div class="cart-layout">
+          <div class="cart-items" id="cart-items" aria-label="Items in your cart">
+            <article class="cart-item" data-id="kaafi-house-blend">
+              <img src="images/houseBlend.jpg" alt="Kaafi house blend coffee">
+              <div class="cart-item__info"><h2>House Blend Beans</h2><p>Whole beans · 250 g</p><strong>$28.00</strong></div>
+              <label>Quantity <input type="number" min="1" max="20" value="1" name="quantity-house-blend"></label>
+              <button class="text-button" type="button" aria-label="Remove House Blend Beans from cart">Remove</button>
+            </article>
+            <article class="cart-item" data-id="cardamom-coffee">
+              <img src="images/cardamom.jpg" alt="Kaafi cardamom coffee">
+              <div class="cart-item__info"><h2>Cardamom Coffee</h2><p>Ground coffee · 250 g</p><strong>$25.50</strong></div>
+              <label>Quantity <input type="number" min="1" max="20" value="1" name="quantity-cardamom"></label>
+              <button class="text-button" type="button" aria-label="Remove Cardamom Coffee from cart">Remove</button>
+            </article>
+          </div>
+          <aside class="order-summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">Order summary</h2>
+            <p><span>Subtotal</span><strong id="cart-subtotal">$53.50</strong></p>
+            <p><span>Delivery</span><strong>Calculated at checkout</strong></p>
+            <p class="order-summary__total"><span>Total</span><strong id="cart-total">$53.50</strong></p>
+            <a class="button button--primary" href="payment.html">Continue to payment</a>
+            <a class="order-summary__back" href="products.html">Continue shopping</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><a href="index.html">Kaafi</a><p>A coffeehouse inspired by heritage, craft, and good company.</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="cart.html">Cart</a><a href="orders.html">My Orders</a></nav>
+      <small>© 2026 Kaafi Coffee Store. All rights reserved.</small>
+    </footer>
+  </body>
+</html>
