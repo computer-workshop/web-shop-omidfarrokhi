@@ -1306,9 +1306,10 @@ button:focus-visible {
   .site-nav {
     order: 1;
     width: 100%;
-    justify-content: space-between;
-    gap: 0.5rem;
-    overflow-x: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem 1rem;
+    overflow: visible;
     padding: 0.3rem 0 0.1rem;
   }
 
