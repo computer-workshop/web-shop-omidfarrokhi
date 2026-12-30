@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your Kaafi coffee orders and their status.">
+    <title>My Orders | Kaafi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/kaafi-logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="index.html" aria-label="Kaafi home"><img src="images/kaafi-logo.svg" alt="Kaafi coffee shop logo"></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="products.html">Products</a>
+        <a href="cart.html">Cart <span id="cart-count">2</span></a><a href="orders.html" aria-current="page">My Orders</a>
+      </nav>
+      <a class="button button--primary" href="products.html">Order coffee</a>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">My Orders</li></ol></nav>
+      <section class="orders-page" aria-labelledby="orders-title">
+        <p class="eyebrow">Your Kaafi history</p>
+        <h1 id="orders-title">My orders</h1>
+        <div class="orders-table-wrap" id="orders-list">
+          <table class="orders-table">
+            <caption>Recent orders</caption>
+            <thead>
+              <tr><th scope="col">Order</th><th scope="col">Date</th><th scope="col">Items</th><th scope="col">Total</th><th scope="col">Status</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">#KAFI-2048</th><td>December 30, 2026</td><td>House Blend Beans, Cardamom Coffee</td><td>$53.50</td><td><span class="order-status order-status--processing">Processing</span></td></tr>
+              <tr><th scope="row">#KAFI-1982</th><td>December 18, 2026</td><td>Arabic Coffee Blend</td><td>$33.50</td><td><span class="order-status order-status--delivered">Delivered</span></td></tr>
+              <tr><th scope="row">#KAFI-1907</th><td>December 04, 2026</td><td>Classic Moka Pot</td><td>$109.00</td><td><span class="order-status order-status--delivered">Delivered</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="orders-empty" id="orders-empty" hidden>
+          <h2>No orders yet</h2>
+          <p>Your coffee orders will appear here after checkout.</p>
+          <a class="button button--primary" href="products.html">Explore the collection</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div><a href="index.html">Kaafi</a><p>A coffeehouse inspired by heritage, craft, and good company.</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="cart.html">Cart</a><a href="orders.html" aria-current="page">My Orders</a></nav>
+      <small>© 2026 Kaafi Coffee Store. All rights reserved.</small>
+    </footer>
+  </body>
+</html>
