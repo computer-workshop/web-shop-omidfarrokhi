@@ -587,6 +587,113 @@ button:focus-visible {
   padding: 0.4rem 0.6rem;
 }
 
+.product-detail {
+  display: grid;
+  width: min(100%, var(--content-width));
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  margin-inline: auto;
+  padding: clamp(3rem, 7vw, 6rem) var(--gutter);
+}
+
+.product-detail__media {
+  overflow: hidden;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  border: 1px solid rgb(75 45 32 / 14%);
+  background: var(--sand);
+}
+
+.product-detail__media img {
+  width: 100%;
+  max-height: 34rem;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+.product-detail__content h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+}
+
+.product-detail__price {
+  margin-bottom: 1rem;
+  color: var(--brown);
+  font-family: var(--display);
+  font-size: 1.5rem;
+}
+
+.product-detail__description {
+  max-width: 36rem;
+  color: var(--brown-muted);
+  font-size: 1.25rem;
+}
+
+.product-detail__note {
+  margin-top: 1rem;
+  color: var(--brown-muted);
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.product-specifications,
+.related-products {
+  padding: clamp(3.5rem, 7vw, 5.5rem) var(--gutter);
+}
+
+.product-specifications {
+  background: var(--paper);
+}
+
+.product-specifications > .eyebrow,
+.product-specifications > h2,
+.specification-table,
+.related-products > .eyebrow,
+.related-products > h2,
+.related-products > .product-grid {
+  width: min(100%, var(--content-width));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.specification-table {
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.specification-table th,
+.specification-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid rgb(75 45 32 / 16%);
+}
+
+.specification-table th {
+  width: 32%;
+  color: var(--brown);
+  font-weight: 700;
+}
+
+.related-products {
+  background: var(--cream);
+}
+
+@media (max-width: 720px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .product-detail__media img {
+    max-height: 25rem;
+  }
+
+  .specification-table th,
+  .specification-table td {
+    padding: 0.7rem 0.45rem;
+  }
+}
+
 .benefits {
   background: var(--brown);
   color: var(--paper);
