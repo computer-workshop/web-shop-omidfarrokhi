@@ -37,6 +37,33 @@
         <h1 id="products-title">Coffee for every ritual</h1>
         <p>Explore heritage-inspired blends, freshly ground coffee, and tools for your daily brew.</p>
       </section>
+
+      <section class="catalog" aria-label="Browse products">
+        <form class="catalog-search" role="search" action="products.html" method="get">
+          <label for="product-search">Search products</label>
+          <div class="catalog-search__controls">
+            <input id="product-search" name="search" type="search" placeholder="Try cardamom coffee" autocomplete="off">
+            <button class="button button--primary" type="submit">Search</button>
+          </div>
+        </form>
+
+        <div class="catalog-toolbar">
+          <div class="category-filters" role="group" aria-label="Filter products by category">
+            <button class="filter-button is-active" type="button" data-category="all" aria-pressed="true">All products</button>
+            <button class="filter-button" type="button" data-category="coffee-beans" aria-pressed="false">Whole beans</button>
+            <button class="filter-button" type="button" data-category="ground-coffee" aria-pressed="false">Ground coffee</button>
+            <button class="filter-button" type="button" data-category="brewing-tools" aria-pressed="false">Brewing tools</button>
+          </div>
+          <label class="catalog-sort" for="product-sort">Sort by
+            <select id="product-sort" name="sort">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
