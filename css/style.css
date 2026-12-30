@@ -380,8 +380,11 @@ button:focus-visible {
 .product-card__details img {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
-  background: var(--sand);
+  padding: 0.6rem;
+  border: 1px solid rgb(75 45 32 / 10%);
+  background: #f1e5d2;
+  object-fit: contain;
+  object-position: center;
   transition: filter 220ms ease;
 }
 
@@ -389,9 +392,10 @@ button:focus-visible {
   filter: saturate(1.08);
 }
 
+.product-card h2,
 .product-card h3 {
   margin: 1rem 0 0.5rem;
-  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  font-size: clamp(0.95rem, 1.25vw, 1.15rem);
   font-weight: 600;
 }
 
@@ -557,7 +561,10 @@ button:focus-visible {
   color: var(--brown);
   cursor: pointer;
   font: 600 0.9rem var(--serif);
-  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
 }
 
 .filter-button:hover,
@@ -806,8 +813,9 @@ button:focus-visible {
     padding: 0.5rem 0.5rem 0.75rem;
   }
 
+  .product-card h2,
   .product-card h3 {
-    font-size: 1.05rem;
+    font-size: 0.95rem;
   }
 
   .product-card > p:not(.product-card__price) {
