@@ -1045,13 +1045,63 @@ button:focus-visible {
     width: 100%;
   }
 
-  .orders-table {
-    min-width: 42rem;
+  .orders-table-wrap {
+    overflow: visible;
+    border: 0;
+    background: transparent;
   }
 
-  .orders-table th,
-  .orders-table td {
-    padding: 0.75rem;
+  .orders-table,
+  .orders-table tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .orders-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  .orders-table caption {
+    padding: 0 0 0.75rem;
+  }
+
+  .orders-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.3rem 0.8rem;
+    margin-bottom: 0.8rem;
+    padding: 0.8rem;
+    border: 1px solid rgb(75 45 32 / 15%);
+    background: var(--paper);
+  }
+
+  .orders-table tbody th,
+  .orders-table tbody td {
+    display: block;
+    min-width: 0;
+    padding: 0.4rem 0;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .orders-table tbody td::before,
+  .orders-table tbody th::before {
+    display: block;
+    margin-bottom: 0.15rem;
+    color: var(--brown-muted);
+    content: attr(data-label);
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  .orders-table tbody td:nth-child(3) {
+    grid-column: 1 / -1;
   }
 }
 
