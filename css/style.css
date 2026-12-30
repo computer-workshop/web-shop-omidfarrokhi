@@ -761,6 +761,122 @@ button:focus-visible {
   text-decoration: underline;
 }
 
+.checkout-page {
+  width: min(100%, calc(54rem + 2 * var(--gutter)));
+  margin-inline: auto;
+  padding: clamp(3rem, 7vw, 6rem) var(--gutter);
+}
+
+.checkout-form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.checkout-form fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  border: 1px solid rgb(75 45 32 / 18%);
+  background: var(--paper);
+}
+
+.checkout-form legend {
+  padding: 0 0.5rem;
+  color: var(--brown);
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.form-grid label {
+  display: grid;
+  align-content: start;
+  gap: 0.35rem;
+  color: var(--brown);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.form-grid__wide {
+  grid-column: 1 / -1;
+}
+
+.form-grid input,
+.form-grid textarea {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid rgb(75 45 32 / 25%);
+  border-radius: 0.2rem;
+  background: var(--cream);
+  color: var(--ink);
+  font: 1rem var(--serif);
+}
+
+.form-grid textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.form-grid input:focus,
+.form-grid textarea:focus {
+  border-color: var(--brass);
+  outline: 2px solid rgb(195 154 85 / 30%);
+}
+
+.checkout-submit {
+  justify-self: start;
+  min-width: 14rem;
+}
+
+.order-confirmation {
+  display: flex;
+  min-height: 60vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(4rem, 10vw, 8rem) var(--gutter);
+  text-align: center;
+}
+
+.order-confirmation__mark {
+  display: grid;
+  width: 4rem;
+  height: 4rem;
+  place-items: center;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--brass);
+  border-radius: 50%;
+  background: var(--brown);
+  color: var(--paper);
+  font: 2rem Arial, sans-serif;
+}
+
+.order-confirmation h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 5vw, 3.7rem);
+}
+
+.order-confirmation > p:not(.eyebrow) {
+  max-width: 36rem;
+  color: var(--brown-muted);
+  font-size: 1.25rem;
+}
+
+.order-confirmation__number strong {
+  color: var(--brown);
+}
+
+.order-confirmation .button {
+  margin-top: 0.5rem;
+}
+
 .product-specifications,
 .related-products {
   padding: clamp(3.5rem, 7vw, 5.5rem) var(--gutter);
@@ -836,6 +952,18 @@ button:focus-visible {
   .cart-item > .text-button {
     grid-column: 3;
     grid-row: 2;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid__wide {
+    grid-column: auto;
+  }
+
+  .checkout-submit {
+    width: 100%;
   }
 }
 
