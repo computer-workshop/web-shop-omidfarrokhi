@@ -40,3 +40,56 @@ addButtons.forEach((button) => {
     else announceCartUpdate("Could not save your cart. Please try again.");
   });
 });
+
+const catalog = document.querySelector("#product-list");
+if (catalog) {
+  const cards = [...catalog.querySelectorAll(".product-card")];
+  const searchInput = document.querySelector("#product-search");
+  const filterButtons = [...document.querySelectorAll(".filter-button[data-category]")];
+  const sortSelect = document.querySelector("#product-sort");
+  const emptyMessage = document.querySelector("#product-empty");
+  cards.forEach((card, index) => { card.dataset.originalOrder = String(index); });
+  let selectedCategory = "all";
+
+  const applyCatalogControls = () => {
+    const query = (searchInput?.value || "").trim().toLocaleLowerCase();
+    let visibleCount = 0;
+    cards.forEach((card) => {
+      const searchableText = `${card.querySelector("h2, h3")?.textContent || ""} ${card.querySelector("p")?.textContent || ""}`.toLocaleLowerCase();
+      const matchesText = searchableText.includes(query);
+      const matchesCategory = selectedCategory === "all" || card.dataset.category === selectedCategory;
+      card.hidden = !(matchesText && matchesCategory);
+      if (!card.hidden) visibleCount += 1;
+    });
+    if (emptyMessage) emptyMessage.hidden = visibleCount > 0;
+
+    const sortMode = sortSelect?.value || "featured";
+    const sortedCards = [...cards].sort((a, b) => {
+      if (sortMode === "price-low" || sortMode === "price-high") {
+        const delta = Number(a.dataset.price) - Number(b.dataset.price);
+        return sortMode === "price-low" ? delta : -delta;
+      }
+      if (sortMode === "name") {
+        return a.querySelector("h2, h3").textContent.localeCompare(b.querySelector("h2, h3").textContent);
+      }
+      return Number(a.dataset.originalOrder) - Number(b.dataset.originalOrder);
+    });
+    sortedCards.forEach((card) => catalog.append(card));
+  };
+
+  searchInput?.addEventListener("input", applyCatalogControls);
+  document.querySelector(".catalog-search")?.addEventListener("submit", (event) => event.preventDefault());
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      selectedCategory = button.dataset.category;
+      filterButtons.forEach((filter) => {
+        const isSelected = filter === button;
+        filter.classList.toggle("is-active", isSelected);
+        filter.setAttribute("aria-pressed", String(isSelected));
+      });
+      applyCatalogControls();
+    });
+  });
+  sortSelect?.addEventListener("change", applyCatalogControls);
+  applyCatalogControls();
+}
