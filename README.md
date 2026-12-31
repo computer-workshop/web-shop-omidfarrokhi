@@ -57,3 +57,7 @@ Cart and order data are saved in the browser’s `localStorage` using the keys `
 
    ```bash
    git clone https://github.com/computer-workshop/web-shop-omidfarrokhi.git
+
+## Live URL
+
+**Live site:** https://computer-workshop.github.io/web-shop-omidfarrokhi/
