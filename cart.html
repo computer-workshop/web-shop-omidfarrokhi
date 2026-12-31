@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/storage.js" defer></script>
     <script src="js/menu.js" defer></script>
+    <script src="js/cart.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -30,19 +31,11 @@
         <p class="eyebrow">Your selection</p>
         <h1 id="cart-title">Shopping cart</h1>
         <div class="cart-layout">
-          <div class="cart-items" id="cart-items" aria-label="Items in your cart">
-            <article class="cart-item" data-id="kaafi-house-blend">
-              <img src="images/houseBlend.jpg" alt="Kaafi house blend coffee">
-              <div class="cart-item__info"><h2>House Blend Beans</h2><p>Whole beans · 250 g</p><strong>$28.00</strong></div>
-              <label>Quantity <input type="number" min="1" max="20" value="1" name="quantity-house-blend"></label>
-              <button class="text-button" type="button" aria-label="Remove House Blend Beans from cart">Remove</button>
-            </article>
-            <article class="cart-item" data-id="cardamom-coffee">
-              <img src="images/cardamom.jpg" alt="Kaafi cardamom coffee">
-              <div class="cart-item__info"><h2>Cardamom Coffee</h2><p>Ground coffee · 250 g</p><strong>$25.50</strong></div>
-              <label>Quantity <input type="number" min="1" max="20" value="1" name="quantity-cardamom"></label>
-              <button class="text-button" type="button" aria-label="Remove Cardamom Coffee from cart">Remove</button>
-            </article>
+          <div class="cart-items" id="cart-items" aria-label="Items in your cart"></div>
+          <div class="cart-empty" id="cart-empty" hidden>
+            <h2>Your cart is empty</h2>
+            <p>Explore our coffee and find your next favorite.</p>
+            <a class="button button--primary" href="products.html">Browse products</a>
           </div>
           <aside class="order-summary" aria-labelledby="summary-title">
             <h2 id="summary-title">Order summary</h2>
