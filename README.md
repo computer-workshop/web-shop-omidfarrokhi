@@ -1,4 +1,4 @@
-# Kaafi Coffee Store
+# Kaafi | الکافی Coffee Store
 
 <p align="center">
   <img src="images/kaafi-logo.svg" alt="Kaafi Arabic logo" width="180">
