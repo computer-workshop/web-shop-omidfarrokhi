@@ -41,6 +41,10 @@ img {
   max-width: 100%;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 h1,
 h2,
 h3,
@@ -589,6 +593,14 @@ button:focus-visible {
 
 .catalog-sort select {
   padding: 0.4rem 0.6rem;
+}
+
+.catalog-empty {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px dashed rgb(75 45 32 / 28%);
+  color: var(--brown-muted);
+  text-align: center;
 }
 
 .product-detail {
