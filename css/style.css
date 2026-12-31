@@ -1290,7 +1290,7 @@ button:focus-visible {
   justify-self: end;
 }
 
-.site-footer > div > a {
+.site-footer > div:not(.site-footer__contact) > a {
   display: inline-block;
   margin-bottom: 0.6rem;
   color: #50483a;
@@ -1340,7 +1340,8 @@ button:focus-visible {
 }
 
 .site-footer__contact a {
-  color: inherit;
+  color: var(--paper);
+  font: 500 1rem var(--serif);
   text-decoration-color: rgb(231 201 143 / 50%);
   text-underline-offset: 0.18em;
 }
