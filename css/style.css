@@ -960,6 +960,29 @@ button:focus-visible {
   margin-top: 0.5rem;
 }
 
+.cart-toast {
+  position: fixed;
+  z-index: 30;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: min(26rem, calc(100vw - 2rem));
+  margin: 0;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid var(--brass);
+  background: var(--deep-brown);
+  color: var(--paper);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(0.5rem);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.cart-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .product-specifications,
 .related-products {
   padding: clamp(3.5rem, 7vw, 5.5rem) var(--gutter);
