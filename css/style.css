@@ -659,6 +659,21 @@ button:focus-visible {
   gap: 1rem;
 }
 
+.cart-empty {
+  padding: 2rem;
+  border: 1px dashed rgb(75 45 32 / 28%);
+  background: var(--paper);
+  text-align: center;
+}
+
+.cart-empty h2 {
+  font-size: 1.5rem;
+}
+
+.cart-empty p {
+  color: var(--brown-muted);
+}
+
 .cart-item {
   display: grid;
   grid-template-columns: 6rem minmax(0, 1fr) auto auto;
