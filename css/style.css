@@ -105,6 +105,10 @@ button:focus-visible {
   gap: clamp(1rem, 3vw, 2.75rem);
 }
 
+.menu-toggle {
+  display: none;
+}
+
 .site-nav a,
 .site-footer nav a {
   color: inherit;
@@ -1303,14 +1307,61 @@ button:focus-visible {
     height: 2.8rem;
   }
 
+  .menu-toggle {
+    display: inline-flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.28rem;
+    padding: 0.45rem;
+    border: 1px solid rgb(75 45 32 / 25%);
+    border-radius: 0.2rem;
+    background: var(--paper);
+    color: var(--brown);
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 1.2rem;
+    height: 2px;
+    background: currentColor;
+    transition: transform 180ms ease, opacity 180ms ease;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(0.39rem) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-0.39rem) rotate(-45deg);
+  }
+
   .site-nav {
     order: 1;
     width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.35rem 1rem;
-    overflow: visible;
-    padding: 0.3rem 0 0.1rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.4rem 0 0;
+  }
+
+  .site-nav.active {
+    display: flex;
+  }
+
+  .site-nav a {
+    padding: 0.75rem 0.25rem;
+    border-top: 1px solid rgb(75 45 32 / 12%);
+    font-size: 0.95rem;
   }
 
   .site-nav a {

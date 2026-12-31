@@ -10,11 +10,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" href="images/kaafi-logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/menu.js" defer></script>
   </head>
   <body>
     <header class="site-header">
       <a class="site-header__brand" href="index.html" aria-label="Kaafi home"><img src="images/kaafi-logo.svg" alt="Kaafi coffee shop logo"></a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
         <a href="index.html">Home</a><a href="products.html">Products</a>
         <a href="cart.html">Cart <span id="cart-count">2</span></a><a href="orders.html" aria-current="page">My Orders</a>
       </nav>
