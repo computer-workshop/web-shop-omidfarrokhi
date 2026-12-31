@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script src="js/storage.js" defer></script>
     <script src="js/menu.js" defer></script>
+    <script src="js/payment.js" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -28,8 +29,8 @@
         <span class="order-confirmation__mark" aria-hidden="true">✓</span>
         <p class="eyebrow">Thank you for choosing Kaafi</p>
         <h1 id="confirmation-title">Your order is confirmed</h1>
-        <p>We’re preparing your coffee with care. A confirmation has been sent to your email.</p>
-        <p class="order-confirmation__number">Order reference <strong>#KAFI-2048</strong></p>
+        <p id="confirmation-message">We’re preparing your coffee with care. Your order has been saved in this browser.</p>
+        <p class="order-confirmation__number">Order reference <strong id="confirmation-reference">—</strong></p>
         <a class="button button--primary" href="products.html">Continue shopping</a>
       </section>
     </main>
